@@ -1,0 +1,73 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1304682064520424
+GameObject:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_Component:
+  - 4: {fileID: 4435100939709096}
+  - 114: {fileID: 114662116657564232}
+  m_Layer: 0
+  m_Name: map_Scene0_0
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4435100939709096
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1304682064520424}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+--- !u!114 &114662116657564232
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1304682064520424}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c14938fcf6fbe9ff500498cac2802223, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  level: 0-0
+  chest_level: 0
+  this_room_x: 0
+  this_room_y: 0
+  the_room: {fileID: 0}
+  room_tf: {fileID: 0}
+  bgm_clip: {fileID: 8300000, guid: a21675fb54f690b4f92f9e700fc861fc, type: 3}
+  map_long: 0
+  type0_list: []
+  type1_list: []
+  type2_list:
+  - {fileID: 1987031433758121, guid: d31ef3507c6bb654182c2a2b3ada6290, type: 2}
+  type3_list: []
+  floor_list: []
+  wall_list:
+  - {fileID: 1504613239934026, guid: 8a97b79e38d05aa41adc88b54b698865, type: 2}
+  - {fileID: 1774028289568956, guid: 34d80358e4d99ee4ea45eea3b7caf008, type: 2}
+  obstacle_list: []
+  enemy_list: []
+  ex_enemy_list: []
+--- !u!1001 &100100000
+Prefab:
+  serializedVersion: 2
+  m_ObjectHideFlags: 1
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications: []
+    m_RemovedComponents: []
+  m_ParentPrefab: {fileID: 0}
+  m_RootGameObject: {fileID: 1304682064520424}
+  m_IsPrefabParent: 1

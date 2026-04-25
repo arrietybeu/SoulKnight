@@ -1,0 +1,72 @@
+# =========================
+# Unity generated folders
+# =========================
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+
+# Rider / Visual Studio per-machine files
+.vs/
+.vsconfig
+.idea/
+CLAUDE.md
+
+# Asset meta data should only be ignored when the corresponding asset is also ignored
+!/[Aa]ssets/**/*.meta
+
+# Auto-generated solution / project files (Unity regenerates them on Editor open)
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.tmp
+*.pdb.meta
+*.dll.meta
+
+# =========================
+# Unity build artifacts
+# =========================
+ExportedObj/
+.consulo/
+*.unitypackage
+*.aab
+*.apk
+*.ipa
+*.app
+
+# Crashlytics generated file
+crashlytics-build.properties
+
+# Packed addressables / asset bundles cache
+/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/*/*.bin*
+/[Aa]ssets/[Ss]treamingAssets/aa.meta
+/[Aa]ssets/[Ss]treamingAssets/aa/*
+
+# =========================
+# OS / Editor cruft
+# =========================
+.DS_Store
+Thumbs.db
+Desktop.ini
+ehthumbs.db
+$RECYCLE.BIN/
+*.swp
+*~
+
+# =========================
+# This project specifics
+# =========================
+# Decompiled placeholder DLLs already removed; ignore any .dll dropped at project root
+/*.dll
+
+# Memory + transcripts from local Claude tooling (not part of game)
+/memory/

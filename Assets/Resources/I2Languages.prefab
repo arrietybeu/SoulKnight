@@ -1,0 +1,3381 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1444405511149973
+GameObject:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_Component:
+  - 4: {fileID: 4497901775481915}
+  - 114: {fileID: 114389757019468680}
+  m_Layer: 0
+  m_Name: I2Languages
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4497901775481915
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1444405511149973}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+--- !u!114 &114389757019468680
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1444405511149973}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7554888af13e447d4982f6ad48f0af4b, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  Google_WebServiceURL:
+  Google_SpreadsheetKey:
+  Google_SpreadsheetName:
+  Google_LastUpdatedVersion:
+  GoogleUpdateFrequency: 3
+  GoogleUpdateDelay: 5
+  mTerms:
+  - Term: A_coin
+    TermType: 0
+    Description:
+    Languages:
+    - coin
+    - 金币
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: A_critical
+    TermType: 0
+    Description:
+    Languages:
+    - critical
+    - 致命一击
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: A_Gem
+    TermType: 0
+    Description:
+    Languages:
+    - Gem
+    - 宝石
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: A_pet_atk
+    TermType: 0
+    Description:
+    Languages:
+    - Pet atk
+    - 宠物攻击力
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: A_pet_hp
+    TermType: 0
+    Description:
+    Languages:
+    - pet hp
+    - 宠物生命值
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: A_speed
+    TermType: 0
+    Description:
+    Languages:
+    - speed
+    - 移动速度
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: boss01
+    TermType: 0
+    Description:
+    Languages:
+    - Grand Knight
+    - 大骑士
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: boss02
+    TermType: 0
+    Description:
+    Languages:
+    - Grand Wizard
+    - 大巫师
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: boss03
+    TermType: 0
+    Description:
+    Languages:
+    - Skeleton King
+    - 骷髅王
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: boss04
+    TermType: 0
+    Description:
+    Languages:
+    - C6H8O6
+    - C6H8O6
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: boss05
+    TermType: 0
+    Description:
+    Languages:
+    - Varkolyn Leader
+    - 瓦克恩头目
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: boss06
+    TermType: 0
+    Description:
+    Languages:
+    - Zulan The Colossus
+    - 巨像 祖兰
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: Buff_info_00
+    TermType: 0
+    Description:
+    Languages:
+    - Increase the critical hit chance of normal weapons
+    - 提升普通枪械武器的暴击率
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: Buff_info_01
+    TermType: 0
+    Description:
+    Languages:
+    - Increase the beam width of laser weapons
+    - 提升激光武器的宽度
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: Buff_info_02
+    TermType: 0
+    Description:
+    Languages:
+    - Increase the number of bullets of shotguns
+    - 增加散弹枪的子弹数量
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: Buff_info_03
+    TermType: 0
+    Description:
+    Languages:
+    - Melee weapons can bounce bullets
+    - 使用近战武器反弹子弹
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: Buff_info_04
+    TermType: 0
+    Description:
+    Languages:
+    - Faster charge time for weapons that require charging
+    - 蓄力武器蓄力加快
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: Buff_info_05
+    TermType: 0
+    Description:
+    Languages:
+    - No extra damage when shield is broken
+    - 护盾被破坏时将不受到额外伤害
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: Buff_info_06
+    TermType: 0
+    Description:
+    Languages:
+    - Immune to traps
+    - 免疫陷阱
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: Buff_info_07
+    TermType: 0
+    Description:
+    Languages:
+    - Immune to gas and slow tile
+    - 免疫毒气及减速
+    Languages_Touch:
+    - Immune to poison gas and slow effect, increased poison damage to monsters.
+    - 免疫毒气及减速，对敌人中毒伤害提升
+    Flags: 0000
+  - Term: Buff_info_08
+    TermType: 0
+    Description:
+    Languages:
+    - Reduce damage taken from explosion and immune to fire
+    - 降低爆炸所受到的伤害并免疫火焰
+    Languages_Touch:
+    - immune to fire and decreased explosion damage, increased fire damage to monsters.
+    - 降低爆炸伤害并免疫火焰，对敌人火焰伤害提升
+    Flags: 0000
+  - Term: Buff_info_09
+    TermType: 0
+    Description:
+    Languages:
+    - Reduced item price in store
+    - 商店打折
+    Languages_Touch:
+    - 40% off in store.
+    - 商店打6折
+    Flags: 0000
+  - Term: Buff_info_10
+    TermType: 0
+    Description:
+    Languages:
+    - Chance to gain life after killing an enemy
+    - 杀死敌人将有概率回复生命值
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: Buff_info_11
+    TermType: 0
+    Description:
+    Languages:
+    - Improve potion effectiveness
+    - 提升药水恢复能力
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: Buff_info_12
+    TermType: 0
+    Description:
+    Languages:
+    - Improve energy orb effectiveness
+    - 能量球恢复能力提升
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: Buff_info_13
+    TermType: 0
+    Description:
+    Languages:
+    - Increase item pickup radius.
+    - 拾起金币能量球范围提升
+    Languages_Touch:
+    - decreased monster bullet speed, larger pickup radius.
+    - 降低敌人子弹速度，拾起金币能量球范围提升
+    Flags: 0000
+  - Term: Buff_info_14
+    TermType: 0
+    Description:
+    Languages:
+    - Get more gems at the end of each game.
+    - 游戏结束时获得更多宝石奖励
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: Buff_info_15
+    TermType: 0
+    Description:
+    Languages:
+    - Increase maximum life.
+    - 提升生命值上限
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: Buff_info_16
+    TermType: 0
+    Description:
+    Languages:
+    - Increase the effectiveness of pets and followers.
+    - 加强宠物及随从
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: Buff_info_17
+    TermType: 0
+    Description:
+    Languages:
+    - Release a radial blast when shield is down.
+    - 护盾破坏时释放冲击波
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: Buff_info_18
+    TermType: 0
+    Description:
+    Languages:
+    - Increase the change of potion drop when breaking crates.
+    - 打破箱子可能掉落恢复药水
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: Buff_info_19
+    TermType: 0
+    Description:
+    Languages:
+    - Decrease bullet spread.
+    - 减少子弹偏移
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: buy1
+    TermType: 0
+    Description:
+    Languages:
+    - $1
+    - ￥6
+    Languages_Touch:
+    - 'S1 '
+    - R6
+    Flags: 0000
+  - Term: buy2
+    TermType: 0
+    Description:
+    Languages:
+    - $2
+    - ￥12
+    Languages_Touch:
+    - 'S2 '
+    - R12
+    Flags: 0000
+  - Term: buy3
+    TermType: 0
+    Description:
+    Languages:
+    - $3
+    - ￥18
+    Languages_Touch:
+    - 'S3 '
+    - R18
+    Flags: 0000
+  - Term: C_level_up_0
+    TermType: 0
+    Description:
+    Languages:
+    - HP+1
+    - 生命值+1
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: C_level_up_1
+    TermType: 0
+    Description:
+    Languages:
+    - Armor+1
+    - 护甲+1
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: C_level_up_2
+    TermType: 0
+    Description:
+    Languages:
+    - Bullet+20
+    - 子弹+20
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: C_level_up_3
+    TermType: 0
+    Description:
+    Languages:
+    - CD-2
+    - 技能冷却-2
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: C_level_up_4
+    TermType: 0
+    Description:
+    Languages:
+    - Skill+
+    - 技能加强
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: Character1_name
+    TermType: 0
+    Description:
+    Languages:
+    - Knight
+    - 骑士
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: Character1_skill_info
+    TermType: 0
+    Description:
+    Languages:
+    - Use two guns for a short duration
+    - 短时间内使用两把枪
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: Character1_skill_name
+    TermType: 0
+    Description:
+    Languages:
+    - Dual wield
+    - 火力全开
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: Character1_skill_x
+    TermType: 0
+    Description:
+    Languages:
+    - '<color=#00ff00ff>Increase skill duration.</color>'
+    - '<color=#00ff00ff>击杀敌人增加双持持续时间</color>'
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: Character2_name
+    TermType: 0
+    Description:
+    Languages:
+    - Rogue
+    - 游侠
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: Character2_skill_info
+    TermType: 0
+    Description:
+    Languages:
+    - Roll forward and dodge all enemy bullets.
+    - 向前翻滚躲开敌人子弹
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: Character2_skill_name
+    TermType: 0
+    Description:
+    Languages:
+    - Dodge
+    - 翻滚
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: Character2_skill_x
+    TermType: 0
+    Description:
+    Languages:
+    - '<color=#00ff00ff>Increase critical attack chance for the first bullet after dodging.</color>'
+    - '<color=#00ff00ff>翻滚后一秒内下一发子弹暴击率大幅上升</color>'
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: Character3_name
+    TermType: 0
+    Description:
+    Languages:
+    - Wizard
+    - 法师
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: Character3_skill_info
+    TermType: 0
+    Description:
+    Languages:
+    - Stun the enemy with a powerful lightning strike
+    - 发出强力的闪电击晕敌人
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: Character3_skill_name
+    TermType: 0
+    Description:
+    Languages:
+    - Lightning Strike
+    - 奥术闪电
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: Character3_skill_x
+    TermType: 0
+    Description:
+    Languages:
+    - '<color=#00ff00ff>Increase lightning damage.</color>'
+    - '<color=#00ff00ff>闪电的伤害加强</color>'
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: Character4_name
+    TermType: 0
+    Description:
+    Languages:
+    - Assassin
+    - 刺客
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: Character4_skill_info
+    TermType: 0
+    Description:
+    Languages:
+    - Charge forward and perform a powerful melee attack
+    - 突进并进行强力的斩击
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: Character4_skill_name
+    TermType: 0
+    Description:
+    Languages:
+    - Dark Blade
+    - 暗影之刃
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: Character4_skill_x
+    TermType: 0
+    Description:
+    Languages:
+    - '<color=#00ff00ff>Increase melee attack damage</color>'
+    - '<color=#00ff00ff>斩击伤害提升</color>'
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: Character5_name
+    TermType: 0
+    Description:
+    Languages:
+    - Alchemist
+    - 炼金术士
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: Character5_skill_info
+    TermType: 0
+    Description:
+    Languages:
+    - Throw bottles filled with poisonous gas.
+    - 扔出装满有毒气体的瓶子
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: Character5_skill_name
+    TermType: 0
+    Description:
+    Languages:
+    - Gas Grenade
+    - 毒气炸弹
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: Character5_skill_x
+    TermType: 0
+    Description:
+    Languages:
+    - '<color=#00ff00ff>Increase the number of bottles</color>'
+    - '<color=#00ff00ff>瓶子数量增加</color>'
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: Character6_name
+    TermType: 0
+    Description:
+    Languages:
+    - Engineer
+    - 工程师
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: Character6_skill_info
+    TermType: 0
+    Description:
+    Languages:
+    - Summon a gun turret to provide fire support.
+    - 放置一座炮台提供火力支援
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: Character6_skill_name
+    TermType: 0
+    Description:
+    Languages:
+    - Gun Turret
+    - 工程炮台
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: Character6_skill_x
+    TermType: 0
+    Description:
+    Languages:
+    - '<color=#00ff00ff>Turret can shoot missiles.</color>'
+    - '<color=#00ff00ff>炮台会放出导弹</color>'
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: Character7_name
+    TermType: 0
+    Description:
+    Languages:
+    - Vampire
+    - 吸血鬼
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: Character7_skill_info
+    TermType: 0
+    Description:
+    Languages:
+    - ' Release a swarm of bats that attack enemies and increase your health.'
+    - 释放大量蝙蝠攻击敌人并吸取血量
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: Character7_skill_name
+    TermType: 0
+    Description:
+    Languages:
+    - Bat Swarm
+    - 蝙蝠突袭
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: Character7_skill_x
+    TermType: 0
+    Description:
+    Languages:
+    - '<color=#00ff00ff>Improve bat damage</color>'
+    - '<color=#00ff00ff>蝙蝠攻击力提升</color>'
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: Character8_name
+    TermType: 0
+    Description:
+    Languages:
+    - Paladin
+    - 圣骑士
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: Character8_skill_info
+    TermType: 0
+    Description:
+    Languages:
+    - Absorb all damage for a short duration.
+    - 一段时间内吸收所有伤害
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: Character8_skill_name
+    TermType: 0
+    Description:
+    Languages:
+    - Energy Shield
+    - 能量护盾
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: Character8_skill_x
+    TermType: 0
+    Description:
+    Languages:
+    - '<color=#00ff00ff>Absorbed damage turned into energy.</color>'
+    - '<color=#00ff00ff>吸收的伤害将转化成能量</color>'
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: e_alien01
+    TermType: 0
+    Description:
+    Languages:
+    - Alien
+    - 外星人
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: e_alien02
+    TermType: 0
+    Description:
+    Languages:
+    - Alien
+    - 外星人
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: e_alien03
+    TermType: 0
+    Description:
+    Languages:
+    - Alien
+    - 外星人
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: e_battery01
+    TermType: 0
+    Description:
+    Languages:
+    - Battery
+    - 炮台
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: e_creeper
+    TermType: 0
+    Description:
+    Languages:
+    - Goblin
+    - 魔物
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: e_creeper_fly
+    TermType: 0
+    Description:
+    Languages:
+    - Goblin Fly
+    - 飞行魔物
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: e_giant
+    TermType: 0
+    Description:
+    Languages:
+    - Big soldier
+    - 大型士兵
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: e_golem01
+    TermType: 0
+    Description:
+    Languages:
+    - Varkolyn guard
+    - 瓦克恩士兵
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: e_golem02
+    TermType: 0
+    Description:
+    Languages:
+    - Varkolyn guard
+    - 瓦克恩士兵
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: e_hammer
+    TermType: 0
+    Description:
+    Languages:
+    - Skeleton Plus
+    - 大号骷髅
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: e_knight01
+    TermType: 0
+    Description:
+    Languages:
+    - Knight
+    - 骑士
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: e_knight02
+    TermType: 0
+    Description:
+    Languages:
+    - Knight
+    - 骑士
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: e_knight03
+    TermType: 0
+    Description:
+    Languages:
+    - Knight
+    - 骑士
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: e_knight04
+    TermType: 0
+    Description:
+    Languages:
+    - Elite Knight
+    - 精英骑士
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: e_knight05
+    TermType: 0
+    Description:
+    Languages:
+    - Elite Knight
+    - 精英骑士
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: e_knight06
+    TermType: 0
+    Description:
+    Languages:
+    - Elite Knight
+    - 精英骑士
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: e_shaman
+    TermType: 0
+    Description:
+    Languages:
+    - Skeleton Shaman
+    - 骷髅萨满
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: e_skeleton01
+    TermType: 0
+    Description:
+    Languages:
+    - Skeleton
+    - 骷髅小兵
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: e_skeleton02
+    TermType: 0
+    Description:
+    Languages:
+    - Skeleton
+    - 骷髅小兵
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: e_skeleton03
+    TermType: 0
+    Description:
+    Languages:
+    - Skeleton
+    - 骷髅小兵
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: e_skeleton04
+    TermType: 0
+    Description:
+    Languages:
+    - Elite Skeleton
+    - 精英骷髅小兵
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: e_skeleton05
+    TermType: 0
+    Description:
+    Languages:
+    - Elite Skeleton
+    - 精英骷髅小兵
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: e_skeleton06
+    TermType: 0
+    Description:
+    Languages:
+    - Elite Skeleton
+    - 精英骷髅小兵
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: e_slime01
+    TermType: 0
+    Description:
+    Languages:
+    - Slime
+    - 史莱姆
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: e_spider01
+    TermType: 0
+    Description:
+    Languages:
+    - Spider
+    - 蜘蛛
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: e_spider02
+    TermType: 0
+    Description:
+    Languages:
+    - Poison Spider
+    - 毒蜘蛛
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: e_tentacle
+    TermType: 0
+    Description:
+    Languages:
+    - Tentacle
+    - 触手怪
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: e_ufo
+    TermType: 0
+    Description:
+    Languages:
+    - UFO
+    - 飞碟
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: e_wizard01
+    TermType: 0
+    Description:
+    Languages:
+    - Wizard
+    - 巫师小怪
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: e_worm01
+    TermType: 0
+    Description:
+    Languages:
+    - Varkolyn
+    - 瓦克恩
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: Gem shop
+    TermType: 0
+    Description:
+    Languages:
+    - Gem Shop
+    - 宝石商店
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: I_axis_mode1
+    TermType: 0
+    Description:
+    Languages:
+    - Continuous axis mode
+    - 连续轴模式
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: I_axis_mode2
+    TermType: 0
+    Description:
+    Languages:
+    - Discrete axis mode
+    - 离散轴模式
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: I_back
+    TermType: 0
+    Description:
+    Languages:
+    - Back
+    - 返回
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: I_businessman
+    TermType: 0
+    Description:
+    Languages:
+    - Trader
+    - 神秘商贩
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: I_businessman_talk
+    TermType: 0
+    Description:
+    Languages:
+    - See what you need
+    - 看看有什么需要的吧
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: I_c1_talk_1
+    TermType: 0
+    Description:
+    Languages:
+    - You go, I'm taking a break
+    - 你先上，我休息一下
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: I_c2_talk_1
+    TermType: 0
+    Description:
+    Languages:
+    - Wait till I finish this episode.
+    - 等我看完这集
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: I_c3_talk_1
+    TermType: 0
+    Description:
+    Languages:
+    - I can feel the magic weakening
+    - 我感觉到魔法的力量变弱了
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: I_c4_talk_1
+    TermType: 0
+    Description:
+    Languages:
+    - Be careful out there
+    - 路上小心
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: I_c5_talk_1
+    TermType: 0
+    Description:
+    Languages:
+    - Want a drink?
+    - 要来一杯吗？
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: I_c6_talk_1
+    TermType: 0
+    Description:
+    Languages:
+    - Fixing my turret
+    - 我得修好我的炮台
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: I_c7_talk_1
+    TermType: 0
+    Description:
+    Languages:
+    - I don't drink juice
+    - 我不喝果汁
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: I_c8_talk_1
+    TermType: 0
+    Description:
+    Languages:
+    - I like this TV show
+    - 我挺喜欢这部电视剧
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: I_clear
+    TermType: 0
+    Description:
+    Languages:
+    - clear
+    - 完成
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: I_did_not_found
+    TermType: 0
+    Description:
+    Languages:
+    - Not found yet
+    - 未发现
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: I_get
+    TermType: 0
+    Description:
+    Languages:
+    - 'get '
+    - '获得 '
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: I_get_daily_reward
+    TermType: 0
+    Description:
+    Languages:
+    - Get a daily reward
+    - 获得每日奖励
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: I_hire_npc
+    TermType: 0
+    Description:
+    Languages:
+    - hire this guy?
+    - 雇佣这家伙？
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: I_joy_mode1
+    TermType: 0
+    Description:
+    Languages:
+    - Not fixed joy mode
+    - 非固定摇杆模式
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: I_joy_mode2
+    TermType: 0
+    Description:
+    Languages:
+    - Fixed joy mode
+    - 固定摇杆模式
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: I_kill
+    TermType: 0
+    Description:
+    Languages:
+    - 'kill '
+    - '杀死 '
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: I_next_level
+    TermType: 0
+    Description:
+    Languages:
+    - 'next level '
+    - '下一级 '
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: I_no_money
+    TermType: 0
+    Description:
+    Languages:
+    - Not enough money
+    - 金币不足
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: I_plot1
+    TermType: 0
+    Description:
+    Languages:
+    - Magic stones are sacred relics maintaining the balance of the world.
+    - 魔法石是维护魔法世界平衡的神圣物品
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: I_plot2
+    TermType: 0
+    Description:
+    Languages:
+    - One day, a bunch of bad guys stole the magic stones, and the world descended into chaos.
+    - 某一天魔法石被一群坏蛋夺走了，世界陷入混沌
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: I_plot3
+    TermType: 0
+    Description:
+    Languages:
+    - The magical stone that maintains the balance of the world is stolen by high-tech aliens.It all depends on you retrieving the magical stone…
+    - 维持世界平衡的魔法石被拥有高科技的外星生物夺走了你能否夺回魔法石拯救这个世界？
+    Languages_Touch:
+    - Can you take back the magic stones?
+    - 你能否夺回魔法石拯救这个世界？
+    Flags: 0000
+  - Term: I_reborn_AD
+    TermType: 0
+    Description:
+    Languages:
+    - Video ad will be played before end game reward.
+    - 广告将会在结算前展示。
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: I_revive
+    TermType: 0
+    Description:
+    Languages:
+    - revive me
+    - 复活
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: I_teaching_00
+    TermType: 0
+    Description:
+    Languages:
+    - Click the Skill button
+    - 按下技能按钮
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: I_teaching_01
+    TermType: 0
+    Description:
+    Languages:
+    - Select a role
+    - 选择角色
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: I_teaching_02
+    TermType: 0
+    Description:
+    Languages:
+    - Click the Confirm button
+    - 点击确定按钮
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: I_teaching_03
+    TermType: 0
+    Description:
+    Languages:
+    - Go to the door to start the game
+    - 走到门前开始游戏
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: I_teaching_1
+    TermType: 0
+    Description:
+    Languages:
+    - Open the chest and pick up the weapon.
+    - 打开宝箱并捡起里面的武器
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: I_teaching_2
+    TermType: 0
+    Description:
+    Languages:
+    - Clear all enemies in this room
+    - 清理房间里的所有敌人
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: I_teaching_3
+    TermType: 0
+    Description:
+    Languages:
+    - Use the portal to end tutorial
+    - 使用传送门结束教程
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: I_tip
+    TermType: 0
+    Description:
+    Languages:
+    - Tip
+    - 提示
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: I_tip_00
+    TermType: 0
+    Description:
+    Languages:
+    - Please select a power
+    - 选择一个能力
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: I_tip_01
+    TermType: 0
+    Description:
+    Languages:
+    - Armor will automatically regenerate after a while.
+    - 护甲会随着时间自动回复
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: I_tip_02
+    TermType: 0
+    Description:
+    Languages:
+    - Save your energy. Most weapons require energy to fire.
+    - 节省你的能量，大多数武器会消耗能量
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: I_tip_03
+    TermType: 0
+    Description:
+    Languages:
+    - If you are out of energy, you can switch to melee attack by closing up to the enemies.
+    - 如果子弹耗尽，你可以靠近敌人近身搏击
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: I_tip_04
+    TermType: 0
+    Description:
+    Languages:
+    - as you get deeper into the dungeons, merchant items will also get more expensive.
+    - 随着地牢的深入，商人卖的东西会越来越贵
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: I_tip_05
+    TermType: 0
+    Description:
+    Languages:
+    - When shield is down, use cover.
+    - 当护盾被打破时，利用好掩体来争取时间
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: I_tip_06
+    TermType: 0
+    Description:
+    Languages:
+    - After certain levels, you will get a buff.
+    - 特定的关卡结束后，你将获得一项加强
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: I_tip_07
+    TermType: 0
+    Description:
+    Languages:
+    - Not used to the controls? You can change it in settings.
+    - 不习惯现在的操作？设置里可以切换操作模式
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: I_tip_08
+    TermType: 0
+    Description:
+    Languages:
+    - Don’t worry, your pet doesn’t die.
+    - 你的宠物不会被打死，所以不必担心
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: I_use_statue
+    TermType: 0
+    Description:
+    Languages:
+    - Worship this statue
+    - 供奉此雕像
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: item_energy_pot
+    TermType: 0
+    Description:
+    Languages:
+    - Energy Pot
+    - 能量药水
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: item_energy_pot_L
+    TermType: 0
+    Description:
+    Languages:
+    - Energy Pot L
+    - 能量大药水
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: item_health_pot
+    TermType: 0
+    Description:
+    Languages:
+    - Health Pot
+    - 生命药水
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: item_health_pot_L
+    TermType: 0
+    Description:
+    Languages:
+    - Health Pot L
+    - 生命大药水
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: Last Game
+    TermType: 0
+    Description:
+    Languages:
+    - Last Game
+    - 继续游戏
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: LEVEL
+    TermType: 0
+    Description:
+    Languages:
+    - 'Level '
+    - '等级 '
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: MAX
+    TermType: 0
+    Description:
+    Languages:
+    - 'MAX '
+    - '最高 '
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: mercenary1_accept
+    TermType: 0
+    Description:
+    Languages:
+    - Yes, master
+    - 是的，我的主人
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: mercenary1_question
+    TermType: 0
+    Description:
+    Languages:
+    - Need help?
+    - 需要帮忙吗？
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: mercenary1_rejection
+    TermType: 0
+    Description:
+    Languages:
+    - God bless you
+    - 上帝保佑你
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: mercenary1_talk1
+    TermType: 0
+    Description:
+    Languages:
+    - Don't feel comfy with hi-tech
+    - 我不喜欢高科技
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: mercenary1_talk2
+    TermType: 0
+    Description:
+    Languages:
+    - I will protect you
+    - 我会保护你的
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: mercenary2_accept
+    TermType: 0
+    Description:
+    Languages:
+    - =3=
+    - =3=
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: mercenary2_question
+    TermType: 0
+    Description:
+    Languages:
+    - =v=
+    - =v=
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: mercenary2_rejection
+    TermType: 0
+    Description:
+    Languages:
+    - TAT
+    - TAT
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: mercenary2_talk1
+    TermType: 0
+    Description:
+    Languages:
+    - =o=
+    - =o=
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: mercenary2_talk2
+    TermType: 0
+    Description:
+    Languages:
+    - =_=
+    - =_=
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: mercenary3_accept
+    TermType: 0
+    Description:
+    Languages:
+    - Don't get in my way.
+    - 哼，别拖后退
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: mercenary3_question
+    TermType: 0
+    Description:
+    Languages:
+    - What?
+    - 干嘛？
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: mercenary3_rejection
+    TermType: 0
+    Description:
+    Languages:
+    - No money? Get out!
+    - 没钱滚蛋
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: mercenary3_talk1
+    TermType: 0
+    Description:
+    Languages:
+    - I like this gun
+    - 我喜欢这把枪
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: mercenary3_talk2
+    TermType: 0
+    Description:
+    Languages:
+    - Who else!
+    - 还有谁！
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: New Game
+    TermType: 0
+    Description:
+    Languages:
+    - New Game
+    - 新游戏
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: Object_book
+    TermType: 0
+    Description:
+    Languages:
+    - Book
+    - 书籍
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: Object_cellar
+    TermType: 0
+    Description:
+    Languages:
+    - Cellar
+    - 地窖
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: Object_chest
+    TermType: 0
+    Description:
+    Languages:
+    - Chest
+    - 宝箱
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: Object_chest_L1
+    TermType: 0
+    Description:
+    Languages:
+    - unlock this chest
+    - 解锁此宝箱
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: Object_fridge
+    TermType: 0
+    Description:
+    Languages:
+    - Fridge
+    - 冰箱
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: Object_magic_stone
+    TermType: 0
+    Description:
+    Languages:
+    - Magic Stone
+    - 魔法石
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: Object_petfood
+    TermType: 0
+    Description:
+    Languages:
+    - pet food
+    - 猫粮
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: Object_plant
+    TermType: 0
+    Description:
+    Languages:
+    - Plant
+    - 盆栽
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: Object_postman
+    TermType: 0
+    Description:
+    Languages:
+    - Mail Guy
+    - 快递员
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: Object_postman_gone
+    TermType: 0
+    Description:
+    Languages:
+    - See you tomorrow
+    - 明天见
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: Object_postman_talk
+    TermType: 0
+    Description:
+    Languages:
+    - Here is a parcel. Please sign for it.
+    - 这有一个包裹，请签收
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: Object_room_door
+    TermType: 0
+    Description:
+    Languages:
+    - GO!
+    - 出发!
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: Object_safe
+    TermType: 0
+    Description:
+    Languages:
+    - Safe
+    - 保险箱
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: Object_safe_info
+    TermType: 0
+    Description:
+    Languages:
+    - Initial coin
+    - 初始金币
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: Object_slot_machine
+    TermType: 0
+    Description:
+    Languages:
+    - Slot Machine
+    - 抽奖机
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: Object_transfer_gate
+    TermType: 0
+    Description:
+    Languages:
+    - Portal
+    - 传送门
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: Object_tv
+    TermType: 0
+    Description:
+    Languages:
+    - Watch TV
+    - 看电视
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: Pause
+    TermType: 0
+    Description:
+    Languages:
+    - Pause
+    - 暂停
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: Pet_name_1
+    TermType: 0
+    Description:
+    Languages:
+    - Cat
+    - 猫
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: Pet_name_2
+    TermType: 0
+    Description:
+    Languages:
+    - Dog
+    - 柴犬
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: Pet_name_3
+    TermType: 0
+    Description:
+    Languages:
+    - Pig
+    - 小猪
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: Pet_name_4
+    TermType: 0
+    Description:
+    Languages:
+    - Slime
+    - 史莱姆
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: Pet_name_5
+    TermType: 0
+    Description:
+    Languages:
+    - Robot
+    - 机器人
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: pirate
+    TermType: 0
+    Description:
+    Languages:
+    - Pirate
+    - 海盗船
+    Languages_Touch:
+    - Pet Slots
+    - 萌宠老虎机
+    Flags: 0000
+  - Term: statue_kinght_info
+    TermType: 0
+    Description:
+    Languages:
+    - When you use skill, summon a knight to fight along your side.
+    - 使用技能时，召唤骑士为你战斗
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: statue_kinght_name
+    TermType: 0
+    Description:
+    Languages:
+    - Statue of the Knight
+    - 骑士雕像
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: statue_minister_info
+    TermType: 0
+    Description:
+    Languages:
+    - When you use skill, summon a holy aura that heals you.
+    - 使用技能时，释放一片圣光，回复血量
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: statue_minister_name
+    TermType: 0
+    Description:
+    Languages:
+    - Statue of the Priest
+    - 牧师雕像
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: statue_paladin_info
+    TermType: 0
+    Description:
+    Languages:
+    - When you use skill, cast flying daggers.
+    - 使用技能时，放出穿刺飞刀
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: statue_paladin_name
+    TermType: 0
+    Description:
+    Languages:
+    - Statue of the Assassin
+    - 刺客雕像
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: statue_spirit_info
+    TermType: 0
+    Description:
+    Languages:
+    - When you use skill, releas an energy could that helps you regain energy
+    - 使用技能时，释放一片区域回复能量
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: statue_spirit_name
+    TermType: 0
+    Description:
+    Languages:
+    - Statue of the Elf
+    - 精灵雕像
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: statue_thief_info
+    TermType: 0
+    Description:
+    Languages:
+    - When you use skill, get coins from the enemies.
+    - 使用技能时，从敌人处获得金币
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: statue_thief_name
+    TermType: 0
+    Description:
+    Languages:
+    - Status of the Thief
+    - 盗贼雕像
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: statue_wizard_info
+    TermType: 0
+    Description:
+    Languages:
+    - When you use skill, cast magic missiles.
+    - 使用技能时，释放魔能飞弹
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: statue_wizard_name
+    TermType: 0
+    Description:
+    Languages:
+    - Statue of the Sorcerer
+    - 巫师雕像
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: TAP TO START
+    TermType: 0
+    Description:
+    Languages:
+    - Tap to start
+    - 点击开始
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: UNLOCK
+    TermType: 0
+    Description:
+    Languages:
+    - UNLOCK
+    - 解锁
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: UPGRADE
+    TermType: 0
+    Description:
+    Languages:
+    - UPGRADE
+    - 升级
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_000
+    TermType: 0
+    Description:
+    Languages:
+    - Bad Pistol
+    - 破旧的手枪
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_001
+    TermType: 0
+    Description:
+    Languages:
+    - P250 Pistol
+    - P250手枪
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_002
+    TermType: 0
+    Description:
+    Languages:
+    - AK-47
+    - AK-47
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_003
+    TermType: 0
+    Description:
+    Languages:
+    - Shotgun
+    - 散弹枪
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_004
+    TermType: 0
+    Description:
+    Languages:
+    - Shotgun Pro
+    - 散弹枪 Pro
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_005
+    TermType: 0
+    Description:
+    Languages:
+    - UZI
+    - UZI
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_006
+    TermType: 0
+    Description:
+    Languages:
+    - Splitter Cannon
+    - 强力分裂者
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_007
+    TermType: 0
+    Description:
+    Languages:
+    - Snow Fox L
+    - 雪狐 L
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_008
+    TermType: 0
+    Description:
+    Languages:
+    - Snow Fox XL
+    - 雪狐 XL
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_009
+    TermType: 0
+    Description:
+    Languages:
+    - Snow Fox XXL
+    - 雪狐 XXL
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_010
+    TermType: 0
+    Description:
+    Languages:
+    - Desert Eagle
+    - 沙漠之鹰
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_011
+    TermType: 0
+    Description:
+    Languages:
+    - Alien Eagle
+    - 外星之鹰
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_012
+    TermType: 0
+    Description:
+    Languages:
+    - Frost Eagle
+    - 冰霜之鹰
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_013
+    TermType: 0
+    Description:
+    Languages:
+    - Flame Eagle
+    - 火焰之鹰
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_014
+    TermType: 0
+    Description:
+    Languages:
+    - Plasma Eagle
+    - 粒子之鹰
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_015
+    TermType: 0
+    Description:
+    Languages:
+    - Revolver
+    - 左轮手枪
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_016
+    TermType: 0
+    Description:
+    Languages:
+    - Twin-barrel Pistol
+    - 双管手枪
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_017
+    TermType: 0
+    Description:
+    Languages:
+    - Assault Rifle
+    - 突击步枪
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_018
+    TermType: 0
+    Description:
+    Languages:
+    - Assault Rocket
+    - 突击火箭
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_019
+    TermType: 0
+    Description:
+    Languages:
+    - Assault Rilfe Pro
+    - 突击步枪 Pro
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_020
+    TermType: 0
+    Description:
+    Languages:
+    - Shaky Blaster
+    - 不稳定的机枪
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_021
+    TermType: 0
+    Description:
+    Languages:
+    - Blaster
+    - 机枪
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_022
+    TermType: 0
+    Description:
+    Languages:
+    - Twin-barrel Rifle
+    - 双管步枪
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_023
+    TermType: 0
+    Description:
+    Languages:
+    - Splitter Gun
+    - 分裂者
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_024
+    TermType: 0
+    Description:
+    Languages:
+    - Volcanic Blaster
+    - 岩浆机枪
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_025
+    TermType: 0
+    Description:
+    Languages:
+    - M4
+    - M4
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_026
+    TermType: 0
+    Description:
+    Languages:
+    - Improved SMG
+    - 改良冲锋枪
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_027
+    TermType: 0
+    Description:
+    Languages:
+    - MP5
+    - MP5
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_028
+    TermType: 0
+    Description:
+    Languages:
+    - Snow Fox Vintage
+    - 雪狐 土豪金
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_029
+    TermType: 0
+    Description:
+    Languages:
+    - Shotgun Galaxy
+    - 散弹枪 Galaxy
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_030
+    TermType: 0
+    Description:
+    Languages:
+    - Sidewinder Red
+    - 红色响尾蛇
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_031
+    TermType: 0
+    Description:
+    Languages:
+    - Sidewinder Green
+    - 绿色响尾蛇
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_032
+    TermType: 0
+    Description:
+    Languages:
+    - Sniper Rifle
+    - 狙击步枪
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_033
+    TermType: 0
+    Description:
+    Languages:
+    - Soul Calibre
+    - 魅影
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_034
+    TermType: 0
+    Description:
+    Languages:
+    - Glacier
+    - 冰川
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_035
+    TermType: 0
+    Description:
+    Languages:
+    - Aurora
+    - 极光
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_036
+    TermType: 0
+    Description:
+    Languages:
+    - Furnace
+    - 熔炉
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_037
+    TermType: 0
+    Description:
+    Languages:
+    - Fine Machine Gun
+    - 精准机关枪
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_038
+    TermType: 0
+    Description:
+    Languages:
+    - Knight's Fist
+    - 骑士之拳
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_039
+    TermType: 0
+    Description:
+    Languages:
+    - Gas Blaster
+    - 毒气机枪
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_040
+    TermType: 0
+    Description:
+    Languages:
+    - Flame Blaster
+    - 火焰机枪
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_041
+    TermType: 0
+    Description:
+    Languages:
+    - Gatling Gun
+    - 加特林
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_042
+    TermType: 0
+    Description:
+    Languages:
+    - Fusion Drill
+    - 高能钻头
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_043
+    TermType: 0
+    Description:
+    Languages:
+    - Rocket Gun
+    - 火箭炮
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_044
+    TermType: 0
+    Description:
+    Languages:
+    - RPG
+    - RPG
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_045
+    TermType: 0
+    Description:
+    Languages:
+    - Ion Railgun
+    - 离子轨道炮
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_046
+    TermType: 0
+    Description:
+    Languages:
+    - Ion Laser
+    - 离子激光枪
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_047
+    TermType: 0
+    Description:
+    Languages:
+    - Missile Battery
+    - 导弹发射器
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_048
+    TermType: 0
+    Description:
+    Languages:
+    - Next-gen SMG
+    - 次时代冲锋枪
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_049
+    TermType: 0
+    Description:
+    Languages:
+    - Next-next-gen SMG
+    - 次次时代冲锋枪
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_050
+    TermType: 0
+    Description:
+    Languages:
+    - Guardian Rifle
+    - 守卫者
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_051
+    TermType: 0
+    Description:
+    Languages:
+    - Guardian Railgun
+    - 守卫者轨道炮
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_052
+    TermType: 0
+    Description:
+    Languages:
+    - Shotgun M1
+    - 散弹枪 M1
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_053
+    TermType: 0
+    Description:
+    Languages:
+    - Shotgun M2
+    - 散弹枪 M2
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_054
+    TermType: 0
+    Description:
+    Languages:
+    - Shotgun M3
+    - 散弹枪 M3
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_055
+    TermType: 0
+    Description:
+    Languages:
+    - SMG M2
+    - 冲锋枪 M2
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_056
+    TermType: 0
+    Description:
+    Languages:
+    - Rocket Gun M1
+    - 火箭炮 M1
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_057
+    TermType: 0
+    Description:
+    Languages:
+    - SMG M1
+    - 冲锋枪 M1
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_058
+    TermType: 0
+    Description:
+    Languages:
+    - SMG Helix
+    - 冲锋枪 Helix
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_059
+    TermType: 0
+    Description:
+    Languages:
+    - Prototype Railgun
+    - 原型轨道枪
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_060
+    TermType: 0
+    Description:
+    Languages:
+    - Pioneer
+    - 先驱者
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_061
+    TermType: 0
+    Description:
+    Languages:
+    - Blind Missile Battery
+    - 密集火箭发射器
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_062
+    TermType: 0
+    Description:
+    Languages:
+    - Machete
+    - 砍刀
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_063
+    TermType: 0
+    Description:
+    Languages:
+    - Broadsword
+    - 大刀
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_064
+    TermType: 0
+    Description:
+    Languages:
+    - Katana
+    - 武士刀
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_065
+    TermType: 0
+    Description:
+    Languages:
+    - Pirate Saber
+    - 海盗弯刀
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_066
+    TermType: 0
+    Description:
+    Languages:
+    - Double Blade Sword
+    - 双刃剑
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_067
+    TermType: 0
+    Description:
+    Languages:
+    - Rapier
+    - 刺剑
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_068
+    TermType: 0
+    Description:
+    Languages:
+    - Axe
+    - 斧子
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_069
+    TermType: 0
+    Description:
+    Languages:
+    - Battle Axe
+    - 战斧
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_070
+    TermType: 0
+    Description:
+    Languages:
+    - Flame Axe
+    - 火焰战斧
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_071
+    TermType: 0
+    Description:
+    Languages:
+    - Mace
+    - 狼牙棒
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_072
+    TermType: 0
+    Description:
+    Languages:
+    - Pitchfork
+    - 干草叉
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_073
+    TermType: 0
+    Description:
+    Languages:
+    - Spear
+    - 长枪
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_074
+    TermType: 0
+    Description:
+    Languages:
+    - Laser Sword Blue
+    - 光剑 蓝
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_075
+    TermType: 0
+    Description:
+    Languages:
+    - Laser Sword Red
+    - 光剑 红
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_076
+    TermType: 0
+    Description:
+    Languages:
+    - Trident
+    - 三叉戟
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_077
+    TermType: 0
+    Description:
+    Languages:
+    - Grand Knight's Sword
+    - 大骑士的剑
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_078
+    TermType: 0
+    Description:
+    Languages:
+    - Flame Sword
+    - 火焰剑
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_079
+    TermType: 0
+    Description:
+    Languages:
+    - Frost Sword
+    - 冰霜剑
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_080
+    TermType: 0
+    Description:
+    Languages:
+    - Bow
+    - 弓
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_081
+    TermType: 0
+    Description:
+    Languages:
+    - Strong Bow
+    - 强弓
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_082
+    TermType: 0
+    Description:
+    Languages:
+    - Composite Bow
+    - 复合弓
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_083
+    TermType: 0
+    Description:
+    Languages:
+    - Hunter Bow
+    - 猎人弓
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_084
+    TermType: 0
+    Description:
+    Languages:
+    - Crystal Bow
+    - 水晶弓
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_085
+    TermType: 0
+    Description:
+    Languages:
+    - Frost Bow
+    - 冰霜弓
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_086
+    TermType: 0
+    Description:
+    Languages:
+    - Flame Bow
+    - 火焰弓
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_087
+    TermType: 0
+    Description:
+    Languages:
+    - Jade Bow
+    - 翡翠弓
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_088
+    TermType: 0
+    Description:
+    Languages:
+    - Hero bow
+    - 英雄弓
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_089
+    TermType: 0
+    Description:
+    Languages:
+    - Magic Bow
+    - 魔法弓
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_090
+    TermType: 0
+    Description:
+    Languages:
+    - Plunger
+    - 塞子
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_091
+    TermType: 0
+    Description:
+    Languages:
+    - Broom
+    - 扫帚
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_092
+    TermType: 0
+    Description:
+    Languages:
+    - Laser Plunger
+    - 激光塞子
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_093
+    TermType: 0
+    Description:
+    Languages:
+    - Fish
+    - 鱼
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_094
+    TermType: 0
+    Description:
+    Languages:
+    - Laser Fish
+    - 激光鱼
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_095
+    TermType: 0
+    Description:
+    Languages:
+    - Shield
+    - 盾牌
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_096
+    TermType: 0
+    Description:
+    Languages:
+    - Basketball
+    - 篮球
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_097
+    TermType: 0
+    Description:
+    Languages:
+    - Football
+    - 足球
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_098
+    TermType: 0
+    Description:
+    Languages:
+    - Green Onions
+    - 大葱
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_099
+    TermType: 0
+    Description:
+    Languages:
+    - Meat
+    - 肉
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_100
+    TermType: 0
+    Description:
+    Languages:
+    - Badminton Racket
+    - 羽毛球拍
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_101
+    TermType: 0
+    Description:
+    Languages:
+    - Ice Breaker
+    - 碎冰者
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_102
+    TermType: 0
+    Description:
+    Languages:
+    - Nasty Laser
+    - 可恶激光枪
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_103
+    TermType: 0
+    Description:
+    Languages:
+    - Arbitrator
+    - 仲裁者
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_104
+    TermType: 0
+    Description:
+    Languages:
+    - The Judge
+    - 审判者
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_105
+    TermType: 0
+    Description:
+    Languages:
+    - Triple Crossbow
+    - 霰弹弩
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_106
+    TermType: 0
+    Description:
+    Languages:
+    - Crossbow
+    - 弩
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_107
+    TermType: 0
+    Description:
+    Languages:
+    - Crossbow Plus
+    - 弩 Plus
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_108
+    TermType: 0
+    Description:
+    Languages:
+    - Illusion
+    - 梦幻
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_109
+    TermType: 0
+    Description:
+    Languages:
+    - Horn
+    - 喇叭
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_110
+    TermType: 0
+    Description:
+    Languages:
+    - Grenade SMG
+    - 榴弹机枪
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_111
+    TermType: 0
+    Description:
+    Languages:
+    - Bazooka
+    - 火箭筒
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_112
+    TermType: 0
+    Description:
+    Languages:
+    - Magic Staff
+    - 法杖
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_113
+    TermType: 0
+    Description:
+    Languages:
+    - Fine Magic Staff
+    - 精致法杖
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_114
+    TermType: 0
+    Description:
+    Languages:
+    - Staff Of Thunder
+    - 闪电法杖
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_115
+    TermType: 0
+    Description:
+    Languages:
+    - Staff Of Nature
+    - 自然法杖
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_116
+    TermType: 0
+    Description:
+    Languages:
+    - Staff of Sorcery
+    - 巫师法杖
+    Languages_Touch:
+    - Staff of Skeleton
+    - 死灵法杖
+    Flags: 0000
+  - Term: weapon/weapon_117
+    TermType: 0
+    Description:
+    Languages:
+    - Staff Of Frost
+    - 冰之杖
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_118
+    TermType: 0
+    Description:
+    Languages:
+    - Staff Of Flame
+    - 火之杖
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  - Term: weapon/weapon_119
+    TermType: 0
+    Description:
+    Languages:
+    - Staff Of Light
+    - 光之杖
+    Languages_Touch:
+    - 
+    - 
+    Flags: 0000
+  mLanguages:
+  - Name: English
+    Code: en-US
+  - Name: Chinese
+    Code: zh-CN
+  CaseInsensitiveTerms: 0
+  Assets: []
+  NeverDestroy: 1
+  UserAgreesToHaveItOnTheScene: 0
+  UserAgreesToHaveItInsideThePluginsFolder: 0
+  OnMissingTranslation: 1
+--- !u!1001 &100100000
+Prefab:
+  serializedVersion: 2
+  m_ObjectHideFlags: 1
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications: []
+    m_RemovedComponents: []
+  m_ParentPrefab: {fileID: 0}
+  m_RootGameObject: {fileID: 1444405511149973}
+  m_IsPrefabParent: 1

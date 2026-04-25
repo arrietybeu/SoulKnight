@@ -1,0 +1,167 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1753228678896440
+GameObject:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_Component:
+  - 4: {fileID: 4988624432511195}
+  - 114: {fileID: 114434196567942945}
+  - 114: {fileID: 114626607777022365}
+  - 114: {fileID: 114028505766071614}
+  - 114: {fileID: 114389089653723853}
+  m_Layer: 0
+  m_Name: RGGameProcess
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4988624432511195
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1753228678896440}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+--- !u!114 &114434196567942945
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1753228678896440}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 667df04b9bba4f0c8a95a58fa5ab822a, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  scene_list:
+  - map_Scene0_0
+  - map_Scene1_1
+  - map_Scene1_2
+  - map_Scene1_3
+  - map_Scene1_4
+  - map_Scene1_5
+  - map_Scene2_1
+  - map_Scene2_2
+  - map_Scene2_3
+  - map_Scene2_4
+  - map_Scene2_5
+  - map_Scene3_1
+  - map_Scene3_2
+  - map_Scene3_3
+  - map_Scene3_4
+  - map_Scene3_5
+  - map_Scene3_6
+  this_index: 0
+  google_play: {fileID: 0}
+  player_index: 1
+  pet_index: 1
+  p_hp: -1
+  p_energy: -1
+  weapon1: weapon_000
+  weapon2: null
+  coin_value: 0
+  need_ad: 0
+  has_reborn: 0
+  mercenary: null
+  statue_index: 0
+  start_time: 0
+  kill_count: 0
+  buff_count: 0
+  buff_index_list: 0000000000000000000000000000000000000000
+  buff_master_gun: 0
+  buff_master_laser: 0
+  buff_master_shotgun: 0
+  buff_master_sword: 0
+  buff_absorbed: 0
+  buff_armor: 0
+  buff_immune_sting: 0
+  buff_immune_gas: 0
+  buff_immune_fire: 0
+  buff_bargain: 0
+  buff_vampire_hp: 0
+  buff_digestive: 0
+  buff_energy: 0
+  buff_pick_far: 0
+  buff_room_reward: 0
+  buff_hp_max: 0
+  buff_master_pet: 0
+  buff_blast: 0
+  buff_box_rate: 0
+  buff_accurate: 0
+--- !u!114 &114626607777022365
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1753228678896440}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a6cb147d51957ede4bd28385d0353bea, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+--- !u!114 &114028505766071614
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1753228678896440}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 342f8bf850f919102dd601d8af367405, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  set_at_start: 0
+  gems: 0
+  char_list:
+  - unlock: 1
+    level: 0
+  - unlock: 0
+    level: 0
+  - unlock: 0
+    level: 0
+  - unlock: 0
+    level: 0
+  - unlock: 0
+    level: 0
+  - unlock: 0
+    level: 0
+  - unlock: 0
+    level: 0
+  - unlock: 0
+    level: 0
+  pet_list: 0100000000
+  c_levelup_gems: f4010000e8030000dc050000d0070000c4090000
+  c_gems: d0070000d0070000b80b0000a00f000088130000000000000000000000000000
+  pet_gems: 1000
+--- !u!114 &114389089653723853
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1753228678896440}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c9392842c988f1bf6778adeebcb855aa, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+--- !u!1001 &100100000
+Prefab:
+  serializedVersion: 2
+  m_ObjectHideFlags: 1
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications: []
+    m_RemovedComponents: []
+  m_ParentPrefab: {fileID: 0}
+  m_RootGameObject: {fileID: 1753228678896440}
+  m_IsPrefabParent: 1

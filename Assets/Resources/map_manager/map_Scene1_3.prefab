@@ -1,0 +1,109 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1805955405384553
+GameObject:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_Component:
+  - 4: {fileID: 4576513534406156}
+  - 114: {fileID: 114161501052691649}
+  m_Layer: 0
+  m_Name: map_Scene1_3
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4576513534406156
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1805955405384553}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+--- !u!114 &114161501052691649
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1805955405384553}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c14938fcf6fbe9ff500498cac2802223, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  level: 1-3
+  chest_level: 2
+  this_room_x: 0
+  this_room_y: 0
+  the_room: {fileID: 0}
+  room_tf: {fileID: 0}
+  bgm_clip: {fileID: 8300000, guid: f9007674ddcf2914b87bb039df6672ea, type: 3}
+  map_long: 3
+  type0_list:
+  - {fileID: 1117988485477400, guid: 43a266c0adbf84849810bd5aae7c4a44, type: 2}
+  type1_list:
+  - {fileID: 1008743546550804, guid: 2b3dc90f9e41bd549a16694b77d1dd0d, type: 2}
+  - {fileID: 1441538608598618, guid: 3e8e1e6c6957be64d858956ef3c2d976, type: 2}
+  - {fileID: 1538587856365658, guid: 674370c7194be364fb0f26b03a69f4bf, type: 2}
+  type2_list:
+  - {fileID: 1987031433758121, guid: d31ef3507c6bb654182c2a2b3ada6290, type: 2}
+  type3_list:
+  - {fileID: 1043506766177795, guid: 595e891369caa43489646dae8fff9c28, type: 2}
+  - {fileID: 1586232051617777, guid: 135257a29b5099b458aae8ab3e51f9b5, type: 2}
+  - {fileID: 1647304111921272, guid: 7d9bee7e254e91245b97c0d4fdf207ff, type: 2}
+  floor_list:
+  - {fileID: 1886065406859640, guid: 4578a5fd93fe9fe489dbd5de6f2591aa, type: 2}
+  - {fileID: 1574787006815279, guid: c9da4a2abad68a6408dcc424010de2da, type: 2}
+  - {fileID: 1673055985860871, guid: 821ff8d617f39a144b050d59c578d7fc, type: 2}
+  - {fileID: 1402346317447147, guid: 70f2767b0eef99e46b370cb44ce5a38f, type: 2}
+  - {fileID: 1945406078019195, guid: f7efa3ec2f883f441bd54518da69454f, type: 2}
+  - {fileID: 1305499639708695, guid: e76fe8c28d9e65b48be4c3ebc5e9e883, type: 2}
+  wall_list:
+  - {fileID: 1504613239934026, guid: 8a97b79e38d05aa41adc88b54b698865, type: 2}
+  - {fileID: 1774028289568956, guid: 34d80358e4d99ee4ea45eea3b7caf008, type: 2}
+  obstacle_list:
+  - {fileID: 1879731958152308, guid: 87e8af0520ea93a4ab73d11b0754d796, type: 2}
+  - {fileID: 1521062811606018, guid: caa160649c0c2bc47bf646b614660871, type: 2}
+  - {fileID: 1738491494060649, guid: 3daf9373b38db574ba42ec64150d9afa, type: 2}
+  - {fileID: 1774141245330656, guid: 2320c32e565537f418fdd8bc1f2b29d4, type: 2}
+  - {fileID: 1983213389380891, guid: 092ad994a36e7b0428990f0ca1ec13cf, type: 2}
+  - {fileID: 1544483291671674, guid: af2746ccf9e24134ca778ccee1e9a483, type: 2}
+  - {fileID: 1541458997830296, guid: 4bd5be2229222f04c840b95a0876694b, type: 2}
+  - {fileID: 1805710047009897, guid: adc662bc4a93c3844b6900756450e3f3, type: 2}
+  enemy_list:
+  - {fileID: 1914389147106499, guid: 69b5a9ef89e9d0246bf024e8601bae59, type: 2}
+  - {fileID: 1141489196153908, guid: 0790e4c2b16b945469130fa126917c3c, type: 2}
+  - {fileID: 1418969398136972, guid: f19d5a26ab62ee94f939686921629adb, type: 2}
+  - {fileID: 1058525223455021, guid: 29bf2abcb04ead846b04f76466a3984c, type: 2}
+  - {fileID: 1302350641104452, guid: f3de79596da5c784bb73e8a66d4a9837, type: 2}
+  - {fileID: 1729281379077562, guid: 0cf61275598773c4e85535c7314d803f, type: 2}
+  - {fileID: 1365841591707393, guid: 9c975186959596148950ae99b4e612e3, type: 2}
+  - {fileID: 1365841591707393, guid: 9c975186959596148950ae99b4e612e3, type: 2}
+  - {fileID: 1470518198866635, guid: 4addc6cc13c83514e9877d06e3cb3dd2, type: 2}
+  - {fileID: 1470518198866635, guid: 4addc6cc13c83514e9877d06e3cb3dd2, type: 2}
+  ex_enemy_list:
+  - {fileID: 1194879492754857, guid: a5155b42b9b1b2f4ea9a70b2094c167d, type: 2}
+  - {fileID: 1993343196683789, guid: 6d51790b47cd3b94a92be0055188d537, type: 2}
+  - {fileID: 1744488512840621, guid: 48662c5ad0ca39447aa8116b15dfff00, type: 2}
+  - {fileID: 1211892130140742, guid: e8bef7da9f54a9141b94327b5136ee1e, type: 2}
+  - {fileID: 1577900429337428, guid: 8e72749ca564b47449064e5ded870846, type: 2}
+--- !u!1001 &100100000
+Prefab:
+  serializedVersion: 2
+  m_ObjectHideFlags: 1
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications: []
+    m_RemovedComponents: []
+  m_ParentPrefab: {fileID: 0}
+  m_RootGameObject: {fileID: 1805955405384553}
+  m_IsPrefabParent: 1

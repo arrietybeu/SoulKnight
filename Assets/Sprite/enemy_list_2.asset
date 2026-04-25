@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!213 &21300000
+Sprite:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: enemy_list_2
+  m_Rect:
+    serializedVersion: 2
+    x: 66.02675
+    y: 480.0761
+    width: 28.89713
+    height: 25.89713
+  m_Offset: {x: -0.4753135, y: 2.9753253}
+  m_Border: {x: 0, y: 0, z: 0, w: 0}
+  m_PixelsToUnits: 16
+  m_Pivot: {x: 0.48355153, y: 0.61489016}
+  m_Extrude: 1
+  m_IsPolygon: 0
+  m_AtlasName:
+  m_PackingTag:
+  m_RD:
+    texture: {fileID: 2800000, guid: c9a2436b945f7744d8dff58cd6937d5d, type: 3}
+    alphaTexture: {fileID: 0}
+    vertices:
+    - serializedVersion: 2
+      pos: {x: 0.9375, y: -0.125, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0.5625, y: -1, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0.9375, y: -0.9375, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0.25, y: 0.625, z: 0}
+    - serializedVersion: 2
+      pos: {x: -0.5625, y: 0.625, z: 0}
+    - serializedVersion: 2
+      pos: {x: -0.6875, y: -1, z: 0}
+    - serializedVersion: 2
+      pos: {x: -0.875, y: 0.5, z: 0}
+    - serializedVersion: 2
+      pos: {x: -0.875, y: -0.8125, z: 0}
+    indices: 070006000500040005000600010005000400030001000400000001000300020001000000
+    textureRect:
+      serializedVersion: 2
+      x: 66.02675
+      y: 480.0761
+      width: 28.89713
+      height: 25.89713
+    textureRectOffset: {x: 0, y: 0}
+    settingsRaw: 64
+    uvTransform: {x: 16, y: 80, z: 16, w: 496}

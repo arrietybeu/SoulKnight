@@ -1,0 +1,54 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!213 &21300000
+Sprite:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: boss03_6
+  m_Rect:
+    serializedVersion: 2
+    x: 0.07611847
+    y: 283.0761
+    width: 38.872566
+    height: 36.880974
+  m_Offset: {x: 2.4875991, y: -20.516605}
+  m_Border: {x: 0, y: 0, z: 0, w: 0}
+  m_PixelsToUnits: 16
+  m_Pivot: {x: 0.5639937, y: -0.0562924}
+  m_Extrude: 1
+  m_IsPolygon: 0
+  m_AtlasName:
+  m_PackingTag:
+  m_RD:
+    texture: {fileID: 2800000, guid: 95a7e45967bb907419dce4eddb3def69, type: 3}
+    alphaTexture: {fileID: 0}
+    vertices:
+    - serializedVersion: 2
+      pos: {x: 0.9375, y: 2.4375, z: 0}
+    - serializedVersion: 2
+      pos: {x: 1.0625, y: 0.875, z: 0}
+    - serializedVersion: 2
+      pos: {x: 1.0625, y: 2.3125, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0.9375, y: 0.4375, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0.625, y: 0.125, z: 0}
+    - serializedVersion: 2
+      pos: {x: -0.3125, y: 2.4375, z: 0}
+    - serializedVersion: 2
+      pos: {x: -1.1875, y: 2, z: 0}
+    - serializedVersion: 2
+      pos: {x: -1.375, y: 1.375, z: 0}
+    - serializedVersion: 2
+      pos: {x: -1.375, y: 0.125, z: 0}
+    indices: 080007000400060004000700050004000600000004000500030004000000010003000000020001000000
+    textureRect:
+      serializedVersion: 2
+      x: 0.07611847
+      y: 283.0761
+      width: 38.872566
+      height: 36.880974
+    textureRectOffset: {x: 0, y: 0}
+    settingsRaw: 67
+    uvTransform: {x: 16, y: 22, z: 16, w: 281}

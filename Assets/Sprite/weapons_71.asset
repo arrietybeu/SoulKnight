@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!213 &21300000
+Sprite:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: weapons_71
+  m_Rect:
+    serializedVersion: 2
+    x: 91
+    y: 25
+    width: 21
+    height: 21
+  m_Offset: {x: -4.2, y: 0}
+  m_Border: {x: 0, y: 0, z: 0, w: 0}
+  m_PixelsToUnits: 16
+  m_Pivot: {x: 0.3, y: 0.5}
+  m_Extrude: 1
+  m_IsPolygon: 0
+  m_AtlasName:
+  m_PackingTag:
+  m_RD:
+    texture: {fileID: 2800000, guid: c1c106d5ed078464fbfbdfd25d71133c, type: 3}
+    alphaTexture: {fileID: 0}
+    vertices:
+    - serializedVersion: 2
+      pos: {x: -0.3937502, y: 0.65625, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0.9187498, y: 0.65625, z: 0}
+    - serializedVersion: 2
+      pos: {x: -0.3937502, y: -0.65625, z: 0}
+    - serializedVersion: 2
+      pos: {x: 0.9187498, y: -0.65625, z: 0}
+    indices: 000001000200020001000300
+    textureRect:
+      serializedVersion: 2
+      x: 91
+      y: 25
+      width: 21
+      height: 21
+    textureRectOffset: {x: 0, y: 0}
+    settingsRaw: 64
+    uvTransform: {x: 16, y: 97.3, z: 16, w: 35.5}
